@@ -1,0 +1,19 @@
+name: paper-review-backend
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - fastapi
+  - uvicorn
+  - sqlalchemy
+  - pydantic
+  - pydantic-settings
+  - python-multipart
+  - pymupdf  # Rule-based PDF extraction
+  - pdfplumber  # Second PDF extraction tool for HITL
+  - chromadb  # Vector database
+  - rank_bm25  # Lexical search (BM25)
+  - nltk  # For tokenization if needed for BM25
+  - pip
+  - pip:
+    - google-genai  # Google Generative AI SDK
